@@ -14,7 +14,7 @@ from email.mime.text import MIMEText
 st.set_page_config("Meeting Scheduler", "📅", layout="wide")
 
 CSV_FILE = "data/meetings.csv"
-SERVICE_ACCOUNT_FILE = "data/google_service_account.json"
+SERVICE_ACCOUNT_FILE = "google_service_account.json"
 
 TZ = ZoneInfo("Asia/Karachi")
 HOST_EMAIL = os.environ.get("SMTP_USER")
@@ -435,4 +435,5 @@ Meeting Scheduler System
                     except Exception as e:
                         st.error(f"❌ Error updating meeting: {e}")
     else:
+
         st.info("No meetings scheduled yet")
