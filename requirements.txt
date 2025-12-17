@@ -14,8 +14,3 @@ google-api-python-client
 google-auth
 google-auth-oauthlib
 google-auth-httplib2
-
-# Email sending
-setx SMTP_USER "deepakharwani132@gmail.com"
-setx SMTP_PASS "daemqidpcoigbvdn" 
-
