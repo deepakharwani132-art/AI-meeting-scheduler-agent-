@@ -435,5 +435,4 @@ Meeting Scheduler System
                     except Exception as e:
                         st.error(f"❌ Error updating meeting: {e}")
     else:
-
         st.info("No meetings scheduled yet")
